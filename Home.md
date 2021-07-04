@@ -1,7 +1,7 @@
 Welcome to the pythone_basic wiki!
 
 
-type
+_**type**_
 
 * bool : 참/거짓 ex) True
 * list : 순서가 있는 배열, 수정/추가/삭제가 가능한 자료구조 [1,2,3,"4",5]
