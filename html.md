@@ -5,8 +5,8 @@ import requests
 page = requests.get("http://www.google.com") 
 page.text
 
-# 클라이언트(사이트)가 서버에 요청 "구글열어줘" 
-# 서버는 html, css, javascript 응답 response
+ 클라이언트(사이트)가 서버에 요청 "구글열어줘" 
+ 서버는 html, css, javascript 응답 response
 
 
 
