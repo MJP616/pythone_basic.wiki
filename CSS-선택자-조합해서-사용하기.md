@@ -23,3 +23,8 @@ CSS 선택자	        의미
 > .favorite .private	favorite 클래스를 가진 태그에 중첩된, private 클 
                         래스를 가진 태그
 > p .favorite	        p 태그 아래에 중첩된, favorite 클래스를 가진 태그
+
+
+
+
+##ㄱㅕㄹㄱㅜㄱ ㅌㅐㄱㅡㄹㅡㄹ ㅅㅓㄴㅌㅐㄱ! 
