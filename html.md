@@ -1,6 +1,6 @@
 * 파이썬으로 서버에 요청 보내기
 
-import requests
+import requests (selenium과는 다른 패키지 : 크롤링을 하다보면 무엇인가 입력하거나 특정 버튼을 눌러야 하는 상황이 발생합니다. 이 때 selenium을 이용)
 
 page = requests.get("http://www.google.com") 
 page.text
